@@ -1,4 +1,4 @@
-# VisionAid
+# BeMyEyes
 
 VisionAid is a camera-first Flutter/Android visual assistance application backed by a
 Python FastAPI multimodal vision gateway. It opens directly to the rear camera and

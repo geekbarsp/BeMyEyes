@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.dart_tool/
+.flutter-plugins*
+build/
+.gradle/
+.idea/
+*.iml
+mobile/android/local.properties
+mobile/android/key.properties
+*.jks
+*.keystore

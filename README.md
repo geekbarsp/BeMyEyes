@@ -1,6 +1,6 @@
 # BeMyEyes
 
-VisionAid is a camera-first Flutter/Android visual assistance application backed by a
+BeMyEyes is a camera-first Flutter/Android visual assistance application backed by a
 Python FastAPI multimodal vision gateway. It opens directly to the rear camera and
 uses the wake word **Yuji** for hands-free scene questions, OCR, object detection, and
 spoken results. Supporting services include local history/settings and a deliberately
@@ -30,7 +30,7 @@ press and voice confirmation; the user still controls the final action.
 
 ## Important safety boundary
 
-VisionAid is an assistance tool, not a replacement for a cane, guide dog, trained
+BeMyEyes is an assistance tool, not a replacement for a cane, guide dog, trained
 assistant, medical professional, or traffic/navigation judgment. Computer vision can
 miss hazards and misread labels. The AI prompt never guarantees a safe path or claims
 precise distance without depth data.
